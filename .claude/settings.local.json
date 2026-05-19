@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/Users/winwang/PycharmProjects/AI/fast-api-test/.venv/bin/python:*)",
+      "Bash(/Users/winwang/PycharmProjects/AI/fast-api-test/.venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000)",
+      "Bash(curl http://127.0.0.1:8000/health)",
+      "Bash(pkill -f \"uvicorn app.main:app\")",
+      "Bash(curl http://127.0.0.1:8000/users)"
+    ]
+  }
+}
